@@ -1,0 +1,8 @@
+wrangler.jsonc
+worker.js
+.assetsignore
+.wrangler
+.DS_Store
+.git
+.gitignore
+node_modules

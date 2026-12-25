@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-palette="prism">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>隐私政策 · ecume.de</title>
+  <link rel="canonical" href="https://ecume.de/privacy.html" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2305050a'/%3E%3Cpath d='M16 5L27 25H5L16 5Z' fill='none' stroke='%235cf2ff' stroke-width='2.4' stroke-linejoin='round'/%3E%3Ccircle cx='16' cy='19' r='2.8' fill='%238b5cf6'/%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#040407" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="ambientCanvas" aria-hidden="true"></canvas>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <header class="navbar scrolled" role="banner">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="返回 ECUME 首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L21 19H3L12 2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" style="color:var(--a1)"/>
+            <circle cx="12" cy="14" r="2.2" fill="currentColor" style="color:var(--a1)"/>
+          </svg>
+        </span>
+        <span>ECUME</span>
+      </a>
+
+      <nav class="nav-pills" aria-label="导航">
+        <a href="index.html" class="nav-pill">首页</a>
+        <a href="privacy.html" class="nav-pill active" aria-current="page">隐私政策</a>
+        <a href="terms.html" class="nav-pill">服务条款</a>
+      </nav>
+
+      <a href="index.html" class="zen-btn">← 返回视效</a>
+    </div>
+  </header>
+
+  <main class="legal-page">
+    <div class="legal-header">
+      <span class="legal-tag">● PRIVACY POLICY</span>
+      <h1 class="legal-title"><span class="grad-text">隐私政策</span></h1>
+      <p class="legal-meta">更新日期：2026-12-25 · 简洁透明版</p>
+    </div>
+
+    <div class="legal-card-stack">
+      <section class="legal-clause">
+        <span class="clause-num">01</span>
+        <div class="clause-body">
+          <h2>不主动收集敏感信息</h2>
+          <p>本站仅用于实时视觉交互展示，不会主动收集您的姓名、手机号、位置或任何敏感个人数据。</p>
+        </div>
+      </section>
+
+      <section class="legal-clause">
+        <span class="clause-num">02</span>
+        <div class="clause-body">
+          <h2>本地偏好存储</h2>
+          <p>我们仅在您的浏览器本地保存界面配色偏好（<code>localStorage</code>），用于下次访问时延续您的视觉主题，不会上传至任何服务器。</p>
+        </div>
+      </section>
+
+      <section class="legal-clause">
+        <span class="clause-num">03</span>
+        <div class="clause-body">
+          <h2>零出售与零追踪广告</h2>
+          <p>我们绝不出售、出租或共享您的任何信息，也不植入第三方跨站追踪广告脚本。</p>
+        </div>
+      </section>
+
+      <section class="legal-clause">
+        <span class="clause-num">04</span>
+        <div class="clause-body">
+          <h2>您的控制权</h2>
+          <p>您可随时清除浏览器缓存以重置所有本地偏好。若对隐私有任何疑问，请联系 <a href="mailto:privacy@ecume.de">privacy@ecume.de</a>。</p>
+        </div>
+      </section>
+    </div>
+
+    <div class="legal-bottom-nav">
+      <a href="index.html" class="btn btn-glass">← 返回官网首页</a>
+      <a href="terms.html" class="btn btn-glow">阅读服务条款 →</a>
+    </div>
+  </main>
+
+  <footer class="footer" style="padding-bottom:36px">
+    <div class="container footer-row">
+      <span>© 2026 ecume.de</span>
+      <div class="footer-links">
+        <a href="index.html">首页</a>
+        <a href="privacy.html" class="active">隐私政策</a>
+        <a href="terms.html">服务条款</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

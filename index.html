@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-palette="prism">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ECUME · ecume.de</title>
+  <meta name="description" content="ECUME (ecume.de) — 实时光影与空间交互视效官网。" />
+  <link rel="canonical" href="https://ecume.de/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2305050a'/%3E%3Cpath d='M16 5L27 25H5L16 5Z' fill='none' stroke='%235cf2ff' stroke-width='2.4' stroke-linejoin='round'/%3E%3Ccircle cx='16' cy='19' r='2.8' fill='%238b5cf6'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ECUME · ecume.de" />
+  <meta property="og:description" content="实时光影与空间交互视效官网。" />
+  <meta property="og:url" content="https://ecume.de/" />
+  <meta name="theme-color" content="#040407" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Full-Screen Interactive Canvas -->
+  <canvas id="stageCanvas" aria-hidden="true"></canvas>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Minimal Floating Navbar -->
+  <header class="navbar" role="banner">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="ECUME 首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L21 19H3L12 2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" style="color:var(--a1)"/>
+            <circle cx="12" cy="14" r="2.2" fill="currentColor" style="color:var(--a1)"/>
+          </svg>
+        </span>
+        <span>ECUME</span>
+      </a>
+
+      <nav class="nav-pills" aria-label="导航">
+        <a href="#lab" class="nav-pill">视效实验室</a>
+        <a href="privacy.html" class="nav-pill">隐私政策</a>
+        <a href="terms.html" class="nav-pill">服务条款</a>
+      </nav>
+
+      <button type="button" class="zen-btn" data-toggle-zen>
+        <span style="width:6px;height:6px;border-radius:50%;background:var(--a1);box-shadow:0 0 10px var(--a1)"></span>
+        <span class="lbl">沉浸模式</span>
+      </button>
+    </div>
+  </header>
+
+  <button type="button" class="zen-exit" data-toggle-zen>退出沉浸模式 · ESC</button>
+
+  <!-- Full-Viewport Hero -->
+  <main>
+    <section class="hero" aria-label="首屏实时视效">
+      <div class="hero-center">
+        <div class="hero-kicker">
+          <span class="kicker-dot"></span>
+          <span>REALTIME SHADER EXPERIENCE</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="grad-text">光影无界</span><br />
+          <span>所触即未来</span>
+        </h1>
+
+        <p class="hero-hint">
+          移动鼠标操控力场 · 点击任意位置释放脉冲 · 按键 1–4 切换视效
+        </p>
+
+        <div class="hero-actions">
+          <button type="button" class="btn btn-glow" data-toggle-zen>进入纯净沉浸</button>
+          <a href="#lab" class="btn btn-glass">探索视效实验室 ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pure Visual Lab (Zero pricing / corporate fluff) -->
+    <section id="lab" class="lab-section">
+      <div class="container">
+        <div class="lab-grid">
+          <article class="glass-panel lab-panel-wide">
+            <span class="panel-label">● 01 · REACTIVE TOPOGRAPHY</span>
+            <canvas id="waveCanvas" class="lab-canvas" aria-label="动态响应式波形地形"></canvas>
+            <div class="panel-caption">
+              <h3>脉冲地形场</h3>
+              <span>滑过画布以抬升波峰</span>
+            </div>
+          </article>
+
+          <article class="glass-panel lab-panel-half">
+            <span class="panel-label">● 02 · 3D TORUS KNOT</span>
+            <canvas id="knotCanvas" class="lab-canvas" aria-label="可交互 3D 纽结"></canvas>
+            <div class="panel-caption">
+              <h3>空间三维纽结</h3>
+              <span>随光标实时旋转</span>
+            </div>
+          </article>
+
+          <article class="glass-panel lab-panel-half kinetic-poster">
+            <span class="panel-label">● 03 · CHROMATIC TYPE</span>
+            <div class="kinetic-word">ECUME</div>
+            <div class="kinetic-sub">ecume.de · Interactive Light Engine</div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Visual Mode & Palette Dock -->
+  <div class="control-dock" role="toolbar" aria-label="视效与配色控制台">
+    <div class="dock-group">
+      <button type="button" class="dock-btn active" data-mode="nebula"><span class="dock-key">1</span>星云引力</button>
+      <button type="button" class="dock-btn" data-mode="warp"><span class="dock-key">2</span>量子跃迁</button>
+      <button type="button" class="dock-btn" data-mode="liquid"><span class="dock-key">3</span>流体极光</button>
+      <button type="button" class="dock-btn" data-mode="prism"><span class="dock-key">4</span>棱镜核心</button>
+    </div>
+    <span class="dock-divider" aria-hidden="true"></span>
+    <div class="dock-group" aria-label="配色方案">
+      <button type="button" class="swatch prism active" data-set-palette="prism" aria-label="棱镜青紫"></button>
+      <button type="button" class="swatch cyber" data-set-palette="cyber" aria-label="赛博绯红"></button>
+      <button type="button" class="swatch aurora" data-set-palette="aurora" aria-label="极光翡翠"></button>
+      <button type="button" class="swatch solar" data-set-palette="solar" aria-label="曜石熔金"></button>
+    </div>
+  </div>
+
+  <!-- Minimal Footer -->
+  <footer class="footer">
+    <div class="container footer-row">
+      <span>© 2026 ecume.de</span>
+      <div class="footer-links">
+        <a href="privacy.html">隐私政策</a>
+        <a href="terms.html">服务条款</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
